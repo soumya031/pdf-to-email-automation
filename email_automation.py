@@ -12,8 +12,8 @@ print("Columns in Excel:", df.columns.tolist())  # Add this line to debug
 smtp_server = 'smtp.gmail.com'
 smtp_port = 587
 
-sender_email = 'soumyadipsaha743@gmail.com'       # Your email address
-sender_password = 'Soumy@0303'     # App password or your email password
+sender_email = ''       # Your email address
+sender_password = ''     # App password or your email password
 
 # === Step 3: Email Content ===
 subject = "Python developer job opportunity. "
